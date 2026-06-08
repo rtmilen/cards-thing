@@ -1,0 +1,284 @@
+{
+	"cards": [
+		{
+			"title": "Intro to UI/UX",
+			"type": "design",
+			"price": 49,
+			"author": "Jane Doe",
+			"photo": ""
+		},
+		{
+			"title": "Figma Masterclass 2026",
+			"type": "design",
+			"price": 89,
+			"author": "Carlos Santana",
+			"photo": ""
+		},
+		{
+			"title": "Typography and Layouts",
+			"type": "design",
+			"price": 35,
+			"author": "Elena Rostova",
+			"photo": ""
+		},
+		{
+			"title": "Design Systems for Scale",
+			"type": "design",
+			"price": 129,
+			"author": "Marcus Aureli",
+			"photo": ""
+		},
+		{
+			"title": "Mobile App Interaction Design",
+			"type": "design",
+			"price": 75,
+			"author": "Yuki Tanaka",
+			"photo": ""
+		},
+		{
+			"title": "Web Animation Essentials",
+			"type": "design",
+			"price": 59,
+			"author": "David Miller",
+			"photo": ""
+		},
+		{
+			"title": "User Research & Testing",
+			"type": "design",
+			"price": 69,
+			"author": "Sarah Jenkins",
+			"photo": ""
+		},
+		{
+			"title": "3D Modeling for Web with Spline",
+			"type": "design",
+			"price": 110,
+			"author": "Alex Thorne",
+			"photo": ""
+		},
+		{
+			"title": "Advanced React",
+			"type": "development",
+			"price": 99,
+			"author": "John Smith",
+			"photo": ""
+		},
+		{
+			"title": "TypeScript Deep Dive",
+			"type": "development",
+			"price": 79,
+			"author": "Dan Abramov",
+			"photo": ""
+		},
+		{
+			"title": "Next.js Production Ready",
+			"type": "development",
+			"price": 149,
+			"author": "Guillermo Rauch",
+			"photo": ""
+		},
+		{
+			"title": "Node.js Backend Architecture",
+			"type": "development",
+			"price": 119,
+			"author": "Ryan Dahl",
+			"photo": ""
+		},
+		{
+			"title": "CSS Grid & Flexbox Mastery",
+			"type": "development",
+			"price": 29,
+			"author": "Rachel Andrew",
+			"photo": ""
+		},
+		{
+			"title": "Python for Data Science",
+			"type": "development",
+			"price": 89,
+			"author": "Wes McKinney",
+			"photo": ""
+		},
+		{
+			"title": "Docker & Kubernetes Basics",
+			"type": "development",
+			"price": 159,
+			"author": "Nigel Poulton",
+			"photo": ""
+		},
+		{
+			"title": "Building RESTful APIs with Go",
+			"type": "development",
+			"price": 95,
+			"author": "Donovan Mitchell",
+			"photo": ""
+		},
+		{
+			"title": "SEO Strategies",
+			"type": "marketing",
+			"price": 29,
+			"author": "Alice Johnson",
+			"photo": ""
+		},
+		{
+			"title": "Google Ads PPC Bootcamp",
+			"type": "marketing",
+			"price": 199,
+			"author": "Brad Geddes",
+			"photo": ""
+		},
+		{
+			"title": "Social Media Growth Hacking",
+			"type": "marketing",
+			"price": 45,
+			"author": "Gary Vee",
+			"photo": ""
+		},
+		{
+			"title": "Email Marketing Automation",
+			"type": "marketing",
+			"price": 69,
+			"author": "Chase Dimond",
+			"photo": ""
+		},
+		{
+			"title": "Copywriting That Converts",
+			"type": "marketing",
+			"price": 89,
+			"author": "Joanna Wiebe",
+			"photo": ""
+		},
+		{
+			"title": "Content Marketing Frameworks",
+			"type": "marketing",
+			"price": 55,
+			"author": "Neil Patel",
+			"photo": ""
+		},
+		{
+			"title": "TikTok & Reels for Businesses",
+			"type": "marketing",
+			"price": 39,
+			"author": "Amelie Laurent",
+			"photo": ""
+		},
+		{
+			"title": "Web Analytics & GA4 Masterclass",
+			"type": "marketing",
+			"price": 125,
+			"author": "Simo Ahava",
+			"photo": ""
+		},
+		{
+			"title": "Agile & Scrum Product Ownership",
+			"type": "management",
+			"price": 150,
+			"author": "Jeff Sutherland",
+			"photo": ""
+		},
+		{
+			"title": "Project Management Foundations",
+			"type": "management",
+			"price": 49,
+			"author": "Rita Mulcahy",
+			"photo": ""
+		},
+		{
+			"title": "Leadership for Engineering Managers",
+			"type": "management",
+			"price": 249,
+			"author": "Camille Fournier",
+			"photo": ""
+		},
+		{
+			"title": "Strategic Planning and OKRs",
+			"type": "management",
+			"price": 135,
+			"author": "John Doerr",
+			"photo": ""
+		},
+		{
+			"title": "Conflict Resolution for Leads",
+			"type": "management",
+			"price": 79,
+			"author": "Kim Scott",
+			"photo": ""
+		},
+		{
+			"title": "Data-Driven Decision Making",
+			"type": "management",
+			"price": 115,
+			"author": "Tomas Chamorro",
+			"photo": ""
+		},
+		{
+			"title": "Budgeting & Financial Planning",
+			"type": "management",
+			"price": 99,
+			"author": "Warren Buffet",
+			"photo": ""
+		},
+		{
+			"title": "Product Roadmap Essentials",
+			"type": "management",
+			"price": 65,
+			"author": "Marty Cagan",
+			"photo": ""
+		},
+		{
+			"title": "Talent Acquisition Blueprint",
+			"type": "hr",
+			"price": 110,
+			"author": "Lou Adler",
+			"photo": ""
+		},
+		{
+			"title": "Technical Recruiting Strategies",
+			"type": "hr",
+			"price": 140,
+			"author": "Gergely Orosz",
+			"photo": ""
+		},
+		{
+			"title": "Employee Onboarding & Retention",
+			"type": "hr",
+			"price": 59,
+			"author": "Laszlo Bock",
+			"photo": ""
+		},
+		{
+			"title": "Compensation and Benefits Design",
+			"type": "hr",
+			"price": 189,
+			"author": "Josh Bersin",
+			"photo": ""
+		},
+		{
+			"title": "Diversity & Inclusion in Tech",
+			"type": "hr",
+			"price": 45,
+			"author": "Arlan Hamilton",
+			"photo": ""
+		},
+		{
+			"title": "HR Analytics with Excel & Tableau",
+			"type": "hr",
+			"price": 165,
+			"author": "David Green",
+			"photo": ""
+		},
+		{
+			"title": "Employer Branding Excellence",
+			"type": "hr",
+			"price": 85,
+			"author": "Ph.D. John Sullivan",
+			"photo": ""
+		},
+		{
+			"title": "Remote Team Culture Building",
+			"type": "hr",
+			"price": 70,
+			"author": "Jason Fried",
+			"photo": ""
+		}
+	]
+}
